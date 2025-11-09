@@ -4,8 +4,9 @@ A full-stack social media web application inspired by LinkedIn, built with the M
 
 ## 🚀 Live Demo
 
-- **Frontend:** [Your Vercel URL - will add after deployment]
-- **Backend API:** [Your Render URL - will add after deployment]
+- **Frontend:** https://linkedin-clone-frontend-kappa.vercel.app
+- **Backend API:** https://linkedin-clone-backend-mrym.onrender.com
+- **GitHub Repository:** https://github.com/ArshiaMehtaab19/linkedin-clone
 
 ## ✨ Features
 
@@ -224,15 +225,12 @@ linkedin-clone/
 - MongoDB injection prevention
 - CORS configuration
 
-## 📱 Screenshots
-
-*[Add screenshots after deployment]*
 
 ## 👨‍💻 Author
 
-**[Your Name]**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+**[Arshia Mehtaab]**
+- GitHub: [@ArshiaMehtaab19](https://github.com/ArshiaMehtaab19)
+- Email: arshiamehtaab@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -247,7 +245,7 @@ This project is created for educational purposes as part of an internship assign
 ## 📧 Contact
 
 For any queries regarding this project, please contact:
-- **Email**: your.email@example.com
+- **Email**: arshiamehtaab@gmail.com
 - **Assignment Submission**: hr@appdost.in
 
 ---
